@@ -1,0 +1,11 @@
+{
+  "ratings": 20000263,
+  "users": 138493,
+  "rated_movies": 26744,
+  "catalog_movies": 27278,
+  "cutoff": 1256024023,
+  "sample_users": 20000,
+  "train_ratings": 2833773,
+  "eligible_test_ratings": 87863,
+  "train_catalog": 11683
+}

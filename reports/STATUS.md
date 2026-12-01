@@ -1,7 +1,9 @@
-# Verification status
+# Verification
 
-1 fixture test passed, covering archive counts, the global timestamp split and the test catalog. The ranking and recommendation tests could not be collected because SciPy is unavailable. The dataset download failed with Windows socket error 10013. Model building, offline evaluation and dashboard recommendations could not run.
+Verified on Windows using 64-bit Python 3.11.15 and CPU inference. Automated tests reported 3 passed.
 
-Python source compilation and PowerShell script parsing passed. The session had Python 3.14.4. Setup requires Python 3.12, and the attempt to download it was denied by the environment. Streamlit was unavailable.
+Evaluated user CF, item CF, genre content, and the hybrid on 200 held-out users. Verified ten distinct cold-start and personalized recommendations and exclusion of previously rated movies. Playwright captured both dashboard flows.
 
-There are no measured model metrics, generated evaluation plots, model artifacts or interface screenshots for this checkout. The tests that passed used local synthetic fixtures to check preparation and text logic.
+- [Observed dataset and split sizes](dataset.json)
+- [Held-out evaluation](evaluation.json)
+- [Artifact reproduction and launch commands](../README.md)
